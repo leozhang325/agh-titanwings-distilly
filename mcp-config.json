@@ -1,0 +1,11 @@
+{
+  "transport": "stdio",
+  "command": "node",
+  "args": [
+    "bin/distilly.mjs"
+  ],
+  "env": {},
+  "url": null,
+  "source": "package.json bin.distilly",
+  "confidence": "low"
+}
